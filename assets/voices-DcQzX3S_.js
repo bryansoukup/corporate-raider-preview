@@ -1,0 +1,1 @@
+import{u as e}from"./play-DPV4RvE7.js";export{e as primeVoices};
