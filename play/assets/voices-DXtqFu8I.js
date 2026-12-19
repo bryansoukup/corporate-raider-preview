@@ -1,0 +1,1 @@
+import{d as e}from"./play-B7fl_nwf.js";export{e as primeVoices};
